@@ -37,6 +37,15 @@ Explore my projects, experiments, and research below.
 
 ---
 
+## 🔬 Research Interests
+
+- Machine Learning
+- Deep Learning
+- Natural Language Processing (NLP)
+- Bioinformatics
+
+---
+
 ## ⭐ Featured Projects
 
 | Project | Description | Tech Stack |
