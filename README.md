@@ -34,7 +34,7 @@ Outside the code, I'm fascinated by technology, futuristic ideas, and anime. Thi
 
 
 ---
-
+<!--
 ## 🔬 Research Interests
 
 - Machine Learning and Deep Learning
@@ -60,7 +60,7 @@ Outside the code, I'm fascinated by technology, futuristic ideas, and anime. Thi
 - Retrieval-Augmented Generation (RAG) and AI Agents
 - Efficient model inference and optimization
 - Practical applications of Generative AI
-
+-->
 
 
 ---
