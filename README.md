@@ -187,5 +187,143 @@ Think of this GitHub as my little corner of the tech universe — a growing coll
 
 ---
 
+## 🌸 My Favorites 
+
+These are some of my favorite anime, cartoons, manhwa and Pokémon.
+
+<details>
+<summary><b>More about my favorite stuff</b></summary>
+<br>
+
+## 🎌 Anime
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="fav/kamisama-kiss.jpeg" alt="Kamisama Kiss poster" width="180">
+<h3>Kamisama Kiss</h3>
+<p><strong>Original name:</strong> 神様はじめました (<em>Kamisama Hajimemashita</em>)<br />
+<strong>Creator:</strong> Julietta Suzuki (manga); anime by TMS Entertainment, 2012  </p>
+<p>A homeless high school girl, Nanami, suddenly becomes a local land god. She has to work with Tomoe, a sharp-tongued fox familiar. It mixes romance, comedy and Japanese folklore.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/dragon-ball-z.jpeg" alt="Dragon Ball Z cast" width="180">
+<h3>Dragon Ball Z</h3>
+<p><strong>Original name:</strong> ドラゴンボールZ (<em>Doragon Bōru Zetto</em>)<br />
+<strong>Creator:</strong> Akira Toriyama; anime by Toei Animation, 1989  </p>
+<p>Goku and his family and friends defend Earth against stronger and stronger enemies. It is famous for its big battles, transformations and friendship.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/hells-paradise.jpeg" alt="Hell's Paradise" width="180">
+<h3>Hell's Paradise</h3>
+<p><strong>Original name:</strong> 地獄楽 (<em>Jigokuraku</em>)<br />
+<strong>Creator:</strong> Yuji Kaku (manga); anime by MAPPA, 2023</p>
+<p>Gabimaru, a ninja on death row, is sent to a mysterious island to find the elixir of life in exchange for a pardon. An executioner, Sagiri, goes with him.</p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><img src="fav/chainsaw-man.jpeg" alt="Chainsaw Man" width="180">
+<h3>Chainsaw Man</h3>
+<p><strong>Original name:</strong> チェンソーマン (<em>Chensō Man</em>)<br />
+<strong>Creator:</strong> Tatsuki Fujimoto (manga); anime by MAPPA, 2022</p>
+<p>Denji, a poor young man, merges with his chainsaw devil dog Pochita and becomes Chainsaw Man. He then joins Public Safety to hunt devils.</p>
+</td>
+</tr>
+</table>
+
+## 📺 Cartoons
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="fav/tom-and-jerry.jpeg" alt="Tom and Jerry at sunset" width="180">
+<h3>Tom and Jerry</h3>
+<p><strong>Original name:</strong> <em>Tom and Jerry</em><br />
+<strong>Creators:</strong> William Hanna and Joseph Barbera, 1940 (USA)  </p>
+<p>A cat and a mouse who chase each other endlessly, told mostly without words. This artwork shows a rare peaceful moment at sunset.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/doraemon.jpeg" alt="Doraemon and friends" width="180">
+<h3>Doraemon</h3>
+<p><strong>Original name:</strong> ドラえもん (<em>Doraemon</em>)<br />
+<strong>Creator:</strong> Fujiko F. Fujio, manga from 1969 (Japan)  </p>
+<p>A robot cat from the future helps Nobita with gadgets from his pocket, such as the Anywhere Door and the Bamboo Copter. Shizuka, Gian and Suneo join the adventures.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/crayon-shin-chan.jpeg" alt="Shin-chan with family and friends" width="180">
+<h3>Crayon Shin-chan</h3>
+<p><strong>Original name:</strong> クレヨンしんちゃん (<em>Kureyon Shin-chan</em>)<br />
+<strong>Creator:</strong> Yoshito Usui, manga from 1990 (Japan)  </p>
+<p>A cheeky five-year-old, Shinnosuke, causes chaos for his family, friends and teachers. His dog Shiro is usually close by.</p>
+</td>
+</tr>
+</table>
+
+> Doraemon and Crayon Shin-chan are Japanese anime. They are listed here as childhood-style cartoons.
+
+## 📖 Manhwa
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="fav/penelope-portrait.jpeg" alt="Penelope portrait" width="180">
+<h3>Villains Are Destined to Die</h3>
+<p><strong>Also known as:</strong> <em>Death Is the Only Ending for the Villainess</em><br />
+<strong>Original name:</strong> 악역의 엔딩은 죽음뿐 (<em>Agyeogui Ending-eun Jugeumppun</em>)<br />
+<strong>Creators:</strong> Gwon Gyeoeul (story), SUOL (art), South Korea  </p>
+<p>A young woman wakes up inside a dating game as the villainess, Penelope Eckart, where almost every route ends in her death. She has to choose her words carefully to survive.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/blinded-by-the-setting-sun.jpeg" alt="Blinded by the Setting Sun" width="180">
+<h3>Blinded by the Setting Sun</h3>
+<p><strong>Also known as:</strong> <em>The Spark in Your Eyes</em><br />
+<strong>Original name:</strong> 저무는 해, 시린 눈 (<em>Jeomuneun Hae, Sirin Nun</em>)<br />
+<strong>Creator:</strong> MURO  </p>
+<p>Hildegar, a feared war leader, suffers a curse that makes her body burn at night. The only one who can ease it is Erkin, a northern pharmacist who does not know she killed his parents.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/your-eternal-lies.jpeg" alt="Your Eternal Lies" width="180">
+<h3>Your Eternal Lies</h3>
+<p><strong>Original name:</strong> 영원한 너의 거짓말 (<em>Yeongwonhan Neoui Geojinmal</em>)<br />
+<strong>Creators:</strong> Kkomak (art), Jeon Huchi (original novel)<br />
+<strong>Status:</strong> Completed  </p>
+<p>Rosen Walker, a famous jailbreaker convicted of killing her husband, is being moved to a harsh island prison. Her guard is the war hero Ian, who slowly uncovers the truth.</p>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><img src="fav/untitled-teal-hair.jpeg" alt="Title to be added (1)" width="180">
+<h3>Title to be added</h3>
+<p><strong>Original name:</strong> To be added  </p>
+<p>A cheerful character with long teal hair, a jewelled hair clip and a yellow dress.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/who-made-me-a-princess.jpeg" alt="Who Made Me a Princess" width="180">
+<h3>Who Made Me a Princess</h3>
+<p><strong>Also known as:</strong> <em>Suddenly I Became a Princess</em><br />
+<strong>Original name:</strong> 어느 날 공주가 되어버렸다 (<em>Eoneu Nal Gongjuga Doeeo Beoryeotda</em>)<br />
+<strong>Creators:</strong> Plutus (story), Spoon (art)</p>
+<p>A modern woman is reborn as Princess Athanasia, who is doomed to die in a novel she once read. She tries to change her fate with her cold father, Emperor Claude.</p>
+</td>
+</tr>
+</table>
+
+## ⚡ Pokémon
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="fav/alolan-ninetales.jpeg" alt="Alolan Ninetales card" width="180">
+<h3>Alolan Ninetales</h3>
+<p><strong>Original name:</strong> アローラ キュウコン (<em>Arōra Kyūkon</em>)<br />
+<strong>Type:</strong> Ice / Fairy in the games (Water on this card)  </p>
+<p>The snowy Alola form of Ninetales, which evolves from Alolan Vulpix. It is graceful and lives on snowy mountains. This card appears to be a custom or fan-made full art.</p>
+</td>
+<td width="33%" valign="top"><img src="fav/zoroark.jpeg" alt="Zoroark card" width="180">
+<h3>Zoroark</h3>
+<p><strong>Original name:</strong> ゾロアーク (<em>Zoroāku</em>)<br />
+<strong>Type:</strong> Dark  </p>
+<p>A fox-like Pokémon that evolves from Zorua. It is a master of illusions and protects its pack by tricking enemies.</p>
+</td>
+</tr>
+</table>
+
+</details>
+
+---
+
+*Artwork and characters belong to their respective creators and owners.*
+
+
+
+
 
 ✨ *Thanks for visiting my profile — let’s build something great together!*
