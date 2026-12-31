@@ -62,9 +62,6 @@ Outside the code, I'm fascinated by technology, futuristic ideas, and anime. Thi
 - Practical applications of Generative AI
 -->
 
-
----
-
 ## 🛠️ Technical Skills
 
 | Category | Tools & Technologies |
