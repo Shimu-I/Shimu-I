@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/playing-with-ai.gif" alt="A person and an android under a huge moon, shaping a glowing neural network together and releasing it into the stars" width="100%">
+  <img src="assets/Holographic%20Earth%20Collaboration%20Animation.gif" alt="A person and an android at a table, building a glowing holographic Earth together" width="100%">
 </p>
 
 # 👩‍💻 Jasmin Sultana Shimu
