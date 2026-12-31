@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/Holographic%20Earth%20Collaboration%20Animation.gif" alt="A person and an android at a table, building a glowing holographic Earth together" width="380">
+  <img src="assets/video-1.gif" alt="A developer at a desk, building and celebrating with a team of friendly robots" width="380">
 </p>
 
 # 👩‍💻 Jasmin Sultana Shimu
