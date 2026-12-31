@@ -134,6 +134,27 @@ Outside the code, I'm fascinated by technology, futuristic ideas, and anime. Thi
 
 ---
 
+## 💼 Featured Projects
+
+### 🤖 AI Projects
+
+| Project | Short intro | GitHub |
+|---------|-------------|--------|
+| **AI Live Interviewer** | Practise job interviews out loud with an AI that listens, follows up and gives feedback. | [Repo](https://github.com/Shimu-I/ai-live-interviewer) |
+| **Agents Workspace** | A 3D office on your own computer where AI agents work as your employees. | [Repo](https://github.com/Shimu-I/agents.workspace) |
+| **AI Document Analyst** | Turns PDF, Office, image and data files into clean Markdown for AI chats. | [Repo](https://github.com/Shimu-I/ai-document-analyst) |
+| **AI Over Coffee** | Picks the AI news that matters every morning and emails it as a five-page PDF. | [Repo](https://github.com/Shimu-I/ai-over-coffee) |
+| **AdBanao** | Helps small businesses create, check and approve social media ads in English or Bangla. | [Repo](https://github.com/Shimu-I/ad-banao) |
+
+### 🔬 Research Projects
+
+| Project | Short intro | GitHub |
+|---------|-------------|--------|
+| **Energy-Effectiveness Trade-offs in Bengali Information Retrieval** | Tests whether better Bengali search is worth the extra energy it uses. | [Repo](https://github.com/Shimu-I/bn-ir-energy) |
+| **Beyond Binary: Explainable Deepfake Detection** | Detects AI-generated images and shows where in the image the evidence was found. | [Repo](https://github.com/Shimu-I/Beyond-Binary-Deepfake-Detection) |
+
+---
+
 ## 📈 GitHub Statistics
 
 [![GitHub Streak](https://github-readme-streak-stats-eight.vercel.app?user=shimu-i&theme=dark)](https://git.io/streak-stats)
